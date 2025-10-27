@@ -1,0 +1,30 @@
+Altair SLC
+
+
+  To clarify the points about using the SAS format
+*O1 XY 333
+           E1 1111
+ - The only way
+  to reconstruct the SAS "sex" format for use in S
+  SAS dataset, recover the format mapping, and the
+*O1 XY 888
+        E1 2222
+ - Altair
+  Personal SLC cannot directly 3333 use SA
+ - If you do not have the SAS format
+  because SLC does not read SAS proprietary format
+  source code (e.g., the PROC FORMAT or CNTLIN= da
+  dataset, there is no way for Altair SLC to recon
+  Altair SLC uses its own proprietary dataset form
+  formats, you need to convert SAS format catalogs
+  cannot access formats.sas7bcat directly.
+ - Essentially, the SAS format catalog is incompat
+  with Altair SLC without converting the format ca
+  code or supporting datasets.
+*O1 XY 888
+        E1 3333
+ This means that having just the SAS format catalo
+  (formats.sas7bcat) is insufficient for Altair Pe
+  the format source code, a CNTLOUT dataset for re
+  catalogs (formats.wpccat) to work properly in SL
+

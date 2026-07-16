@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_create_pdf_from_text",
+  "source_file": "utl-RE-altair-personal-slc-scan-line-after-string-O1-then-extract-number-after-E1-on-next-line.sas",
+  "source_blob_sha": "d9a5736d487cb2373f9f971e8fc9cc55e63cfc05",
+  "source_commit": "01dad0332064873e9ecf8907c938c2a9bb696226",
+  "notes": "STEP 1 of the source script (per its README): ODS PDF destination capturing a fixed-width DATA _null_ / FILE PRINT / CARDS4 read loop over the repo's own *O1/E1 sample text (a short excerpt of the same lines used in the repo's lines.txt/lines.pdf). Output path made relative. The repo's later parse step (STEP 3, infile+scan over *O1/E1) is not included in this bundle -- it depends on a second bare INPUT statement re-reading the following record within one DATA step iteration, which currently does not advance _INFILE_ on this engine (filed as a regression test; see run notes, not referenced here)."
+}

@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA _null_
+
+NOTE: Processing inline DATALINES (10 lines)
+  To clarify the points about using the SAS format
+*O1   XY 333
+              E1   1111
+ - The only way
+  to reconstruct the SAS "sex" format for use in S
+  SAS dataset, recover the format mapping, and the
+*O1   XY 888
+         E1    2222
+ - Altair
+  Personal SLC cannot directly 3333 use SA
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote _null_ (10 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS PDF: rendering images at 150 DPI.
+NOTE: ODS PDF: wrote report to lines.pdf.
